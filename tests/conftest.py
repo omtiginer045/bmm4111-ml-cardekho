@@ -1,3 +1,9 @@
+import matplotlib
+
+# Testlerde pencere açmayan Agg arka ucu: Windows'ta Tk (tkinter) hatasını önler.
+# pyplot'tan önce ayarlanmalı; conftest test modüllerinden önce yüklenir.
+matplotlib.use("Agg")
+
 import numpy as np
 import pandas as pd
 import pytest
